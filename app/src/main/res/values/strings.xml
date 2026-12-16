@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Puztris</string>
+    <string name="credit_author">Prof. Luis A. Lara</string>
+
+    <!-- Pantalla de inicio -->
+    <string name="start_subtitle">Desafío de 20 niveles con Barra Gigante y Bomba</string>
+    <string name="button_play">Jugar</string>
+    <string name="label_high_score_banner">Récord actual</string>
+    <string name="section_controls_title">Controles</string>
+    <string name="controls_keyboard">Teclado: ◀ ▶ mover · ▲ o X rotar · ▼ bajar · Espacio caída rápida · P pausar</string>
+    <string name="controls_touch">Táctil: usa los botones grandes debajo del tablero en tu teléfono</string>
+    <string name="section_specials_title">Reglas especiales</string>
+    <string name="special_giant_bar">Barra Gigante dorada (6 bloques): permite completar 6 líneas a la vez.</string>
+    <string name="special_bomb">6 líneas seguidas activan la Bomba 5×5 que destruye bloques cercanos.</string>
+    <string name="special_color_bonus">Línea de un solo color: otorga el doble de puntos (×2).</string>
+
+    <!-- Panel lateral / HUD -->
+    <string name="label_score">Puntaje</string>
+    <string name="label_level">Nivel</string>
+    <string name="label_lines">Líneas</string>
+    <string name="label_record">Récord</string>
+    <string name="label_next">Siguiente</string>
+    <string name="preview_hidden">Oculta</string>
+    <string name="preview_hidden_hint">Nivel 16+</string>
+    <string name="level_banner_format">Nivel %1$d</string>
+    <string name="color_bonus_notice">¡Línea de un solo color! x2</string>
+    <string name="bomb_ready_notice">¡BOMBA LISTA!</string>
+    <string name="explosion_points_format">¡EXPLOSIÓN! +%1$d</string>
+
+    <!-- Frases por 6 líneas simultáneas -->
+    <string name="six_lines_1">¡GRANDIOSO!</string>
+    <string name="six_lines_2">¡INCREÍBLE!</string>
+    <string name="six_lines_3">¡ESPECTACULAR!</string>
+    <string name="six_lines_4">¡MAGNÍFICO!</string>
+    <string name="six_lines_5">¡ERES UN GENIO!</string>
+    <string name="six_lines_6">¡IMPRESIONANTE!</string>
+
+    <!-- Controles y accesibilidad -->
+    <string name="cd_move_left">Mover a la izquierda</string>
+    <string name="cd_move_right">Mover a la derecha</string>
+    <string name="cd_soft_drop">Bajar más rápido</string>
+    <string name="cd_rotate">Rotar pieza</string>
+    <string name="cd_hard_drop">Caída instantánea</string>
+    <string name="cd_pause">Pausar juego</string>
+    <string name="cd_resume">Reanudar juego</string>
+    <string name="cd_mute">Silenciar sonido</string>
+    <string name="cd_unmute">Activar sonido</string>
+    <string name="cd_hero_art">Ilustración de bloques luminosos y barra dorada</string>
+    <string name="btn_rotate_label">Rotar</string>
+    <string name="btn_drop_label">Caída</string>
+
+    <!-- Pausa -->
+    <string name="pause_title">Juego en pausa</string>
+    <string name="pause_subtitle">Tómate un respiro antes de continuar</string>
+    <string name="button_resume">Continuar</string>
+    <string name="button_restart">Reiniciar</string>
+    <string name="button_home">Inicio</string>
+
+    <!-- Fin del juego -->
+    <string name="game_over_title">Fin del juego</string>
+    <string name="game_over_subtitle">Las piezas alcanzaron la cima del tablero</string>
+    <string name="badge_new_record">¡Nuevo récord!</string>
+    <string name="button_retry">Reintentar</string>
+
+    <!-- Victoria -->
+    <string name="victory_title">¡VICTORIA!</string>
+    <string name="victory_subtitle">¡Completaste los 20 niveles con maestría!</string>
+    <string name="button_play_again">Jugar de nuevo</string>
+</resources>

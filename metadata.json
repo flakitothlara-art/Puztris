@@ -1,0 +1,6 @@
+{
+  "name": "Puztris",
+  "description": "Videojuego puzzle tipo Tetris en español con Barra Gigante dorada de 6 bloques, bomba explosiva 5x5, bono de color x2 y 20 niveles progresivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
